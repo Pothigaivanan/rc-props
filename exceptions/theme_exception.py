@@ -5,3 +5,4 @@ class ThemeNotFoundError(Exception):
 
 class DuplicateThemeError(Exception):
     pass
+
